@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.claude/settings.local.json
+
+# third-party papers: kept locally, not redistributed
+docs/Review_Papers/

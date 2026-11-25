@@ -1,0 +1,4 @@
+# Minimal runtime dependencies (Google Colab already has all of these)
+numpy>=1.24
+matplotlib>=3.7
+ipywidgets>=8
