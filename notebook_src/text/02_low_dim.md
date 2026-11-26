@@ -21,7 +21,7 @@ In words: for each of the $N$ stations, take the **residual** (observed minus pr
 | $\approx 1$ | the model fits the data **to within the noise**, which is the goal |
 | $\ll 1$ | the model is fitting the noise itself (**over-fitting**): suspicious |
 
-<details><summary><b>Show the maths:</b> the same thing in matrix form (as in the review paper)</summary>
+<details><summary><b>Show the maths:</b> the same thing in matrix form</summary>
 
 Writing the data as a vector, the misfit is
 

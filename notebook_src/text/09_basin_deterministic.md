@@ -68,8 +68,8 @@ $$\Phi(\mathbf{m}) = \Phi_d(\mathbf{m}) + \alpha\,\Phi_m(\mathbf{m}),
     distance from a reference model $\mathbf{m}_{\text{ref}}$ (a flat 400 m basin).
 - $\alpha$ is the **regularisation weight**: how much we care about simplicity compared with fitting the data.
 
-Gauss-Newton works exactly as before, now including the penalty. This is the full update, eq. 8 of
-the review paper:
+Gauss-Newton works exactly as before, now including the penalty. This is the full regularised update
+(see e.g. Oldenburg & Li, 2005; Aster, Borchers & Thurber, 2019):
 
 $$\big(\mathbf{J}^T\mathbf{W}_d^T\mathbf{W}_d\mathbf{J} + \alpha\mathbf{R}\big)\,\Delta\mathbf{m}
 = \mathbf{J}^T\mathbf{W}_d^T\mathbf{W}_d\big(\mathbf{d} - G(\mathbf{m}_k)\big) - \alpha\mathbf{R}\,(\mathbf{m}_k - \mathbf{m}_{\text{ref}}).$$

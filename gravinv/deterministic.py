@@ -9,7 +9,8 @@ Two ways of "walking downhill" on the objective Phi = Phi_d + alpha Phi_m:
 
 Gauss-Newton is Newton-Raphson applied to a least-squares objective, with the
 Hessian approximated by J^T W^T W J (we drop the term involving second
-derivatives of G). Each iteration solves (review paper, eqs 8-9):
+derivatives of G). Each iteration solves (see e.g. Aster, Borchers & Thurber 2019;
+Oldenburg & Li 2005):
 
     (J^T W_d^T W_d J + alpha R) dm = J^T W_d^T W_d (d - G(m_k)) - alpha R (m_k - m_ref)
     m_{k+1} = m_k + dm

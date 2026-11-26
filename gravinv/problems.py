@@ -4,7 +4,8 @@ An :class:`InverseProblem` bundles together everything an inversion method
 needs: the forward model G(m), its Jacobian J, the observed data d_obs with
 their standard deviations, and a (Gaussian) prior on the model parameters.
 
-Notation follows the accompanying review paper:
+Notation is the standard one for regularised geophysical inversion
+(e.g. Oldenburg & Li 2005; Aster, Borchers & Thurber 2019):
 
     Phi_d = (d - G(m))^T W_d^T W_d (d - G(m)),   W_d = diag(1 / sigma_d)
 

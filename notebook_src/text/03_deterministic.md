@@ -86,8 +86,8 @@ dimensions the slope becomes the gradient and the curvature becomes the **Hessia
 $\mathbf{H}$ (all the second derivatives $\partial^2\Phi/\partial m_j\partial m_l$), giving
 $\mathbf{H}\,\Delta\mathbf{m} = -\nabla\Phi$. For a least-squares misfit the Hessian is
 approximately $\mathbf{H} \approx 2\mathbf{J}^T\mathbf{W}_d^T\mathbf{W}_d\mathbf{J}$, which needs
-only the Jacobian we already have. This gives the **Gauss-Newton** update (eqs 8–9 of the review
-paper, with no regularisation yet, $\alpha = 0$):
+only the Jacobian we already have. This gives the **Gauss-Newton** update (see e.g. Aster, Borchers &
+Thurber, 2019), with no regularisation yet ($\alpha = 0$):
 
 $$\big(\mathbf{J}^T\mathbf{W}_d^T\mathbf{W}_d\mathbf{J}\big)\,\Delta\mathbf{m}
 = \mathbf{J}^T\mathbf{W}_d^T\mathbf{W}_d\big(\mathbf{d} - G(\mathbf{m}_k)\big),

@@ -27,7 +27,7 @@ tools/split_sections.py        one-off migration from the old single-file CELLS 
 tests/                    pytest suite
 docs/references.md        verified reference list (DOIs checked); included at the end of section 11
 docs/software.md          verified package list (checked 2026-11-25); included (collapsed) in section 11
-docs/Review_Papers/       background papers (ERT) — git-ignored, third-party PDFs, never commit
+docs/Review_Papers/       local background reading — git-ignored; never commit, mention or cite it
 ```
 
 **Never hand-edit `Gravity_Inversion_Demo.ipynb`.** Edit `notebook_src/` and re-run `python build_notebook.py`.
@@ -70,8 +70,9 @@ image syntax over `<img>` tags (attachment support in raw HTML varies by front-e
   symbol means and why it matters. Longer derivations go in collapsible boxes:
   `<details><summary>Show the maths: …</summary> … </details>`.
   Asides (e.g. the adjoint method) use the same `<details>` pattern titled "Aside: …".
-- **Notation** follows the review paper in docs/Review_Papers (§2.2): d = G(m),
-  Φd = (d − G(m))ᵀ W_dᵀ W_d (d − G(m)) with **W_d = diag(1/σ)** (the paper's text says σ — that's a typo),
+- **Notation** is the standard regularised-inversion notation (cite only published refs, e.g. Oldenburg & Li 2005;
+  Aster, Borchers & Thurber 2019): d = G(m),
+  Φd = (d − G(m))ᵀ W_dᵀ W_d (d − G(m)) with **W_d = diag(1/σ)**,
   Φ = Φd + αΦm, Φm = mᵀRm, Gauss-Newton update (Jᵀ W_dᵀ W_d J + αR)Δm = Jᵀ W_dᵀ W_d (d − G(m_k)) − αR(m_k − m_ref),
   Bayes p(m|d) ∝ p(d|m) p(m). Call it "Gauss-Newton (Newton-Raphson for least squares)".
 - **Link to deep learning** (user request): each method section ends with a brief (2–4 sentence)

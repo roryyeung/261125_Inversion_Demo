@@ -36,7 +36,8 @@ hide optional maths — click to open.
 * $\sigma_i$ — the standard deviation of the noise on measurement $i$.
 * $\Phi_d$ — the **data misfit**: how badly a model's predictions disagree with the data.
 
-The notation follows the review in `docs/Review_Papers` (Section 2.2), so you can read the two together.
+This is the standard notation for regularised inversion in geophysics (e.g. Oldenburg & Li, 2005;
+Aster, Borchers & Thurber, 2019; full references in Section 11), so you can read those alongside this notebook.
 </details>
 
 <!-- cell -->

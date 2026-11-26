@@ -3,7 +3,8 @@
 import sys, os
 if "google.colab" in sys.modules and not os.path.exists("gravinv"):
     REPO_URL = "https://github.com/<your-account>/<this-repo>.git"   # <-- set this when the repo is published
-    !git clone -q {REPO_URL} inversion_demo
+    if not os.path.exists("inversion_demo"):    # already cloned (e.g. after a runtime restart)? skip
+        !git clone -q {REPO_URL} inversion_demo
     %cd inversion_demo
     from google.colab import output
     output.enable_custom_widget_manager()
